@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Boxwood.Api/Boxwood.Api.csproj" />
+  <Project Path="tests/Boxwood.Tests/Boxwood.Tests.csproj" />
+</Solution>

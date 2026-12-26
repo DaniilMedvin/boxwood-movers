@@ -1,0 +1,11 @@
+bin/
+obj/
+node_modules/
+dist/
+/tools/out/
+__pycache__/
+.env
+*.local
+*.local.*
+.idea/
+.vs/
