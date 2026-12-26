@@ -155,7 +155,7 @@ export const en: Dict = {
     statusText: { new: 'We’ll call you and agree on the time.', confirmed: 'The crew and the van are booked for you.', onTheWay: 'Your things are on the road.', done: 'Thank you for moving with us.', cancelled: 'If you change your mind, calculate the move again.' } as Record<RequestStatus, string>,
   },
 
-  footer: { note: 'The company, address and phone numbers are made up: this is a portfolio project.', demo: 'Requests stay in your browser and are not sent anywhere.', staff: 'For staff' },
+  footer: { note: 'Study project: the company, prices and requests are made up.', staff: 'For staff' },
   notFound: { title: 'We don’t go there', text: 'This page does not exist. But you can still price a move.', link: 'To the calculator' },
 
   admin: {

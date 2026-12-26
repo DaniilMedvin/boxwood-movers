@@ -17,8 +17,8 @@ export function Hero({ rates }: { rates: Rates }) {
           <img
             key={s.image}
             src={asset(`img/${s.image}.webp`)}
-            srcSet={`${asset(`img/${s.image}-s.webp`)} 900w, ${asset(`img/${s.image}.webp`)} 1800w`}
-            sizes="(max-width: 860px) 100vw, 800px"
+            srcSet={`${asset(`img/${s.image}-s.webp`)} 900w, ${asset(`img/${s.image}.webp`)} 2520w`}
+            sizes="(max-width: 860px) 100vw, 67vw"
             width={1800}
             height={1020}
             alt={s.alt}
@@ -52,7 +52,7 @@ export function Hero({ rates }: { rates: Rates }) {
 }
 
 const Arrow = ({ back }: { back?: boolean }) => (
-  <svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
     <path d={back ? 'm15 5-7 7 7 7' : 'm9 5 7 7-7 7'} />
   </svg>
 )
