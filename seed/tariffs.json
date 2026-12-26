@@ -1,0 +1,4 @@
+[
+  { "daysAgo": 210, "rates": { "flatBase": 2100, "flatRoom": 1150, "officeBase": 2800, "officeRoom": 1500, "carryPerFloor": 100, "passengerLift": 200, "kmIncluded": 15, "perKm": 28, "materials": 300, "fullPacking": 950 } },
+  { "daysAgo": 6, "rates": { "flatBase": 2400, "flatRoom": 1300, "officeBase": 3200, "officeRoom": 1700, "carryPerFloor": 120, "passengerLift": 250, "kmIncluded": 15, "perKm": 32, "materials": 350, "fullPacking": 1100 } }
+]

@@ -1,0 +1,14 @@
+{
+  "rates": {
+    "flatBase": 2400, "flatRoom": 1300, "officeBase": 3200, "officeRoom": 1700, "carryPerFloor": 120,
+    "passengerLift": 250, "kmIncluded": 15, "perKm": 32, "materials": 350, "fullPacking": 1100
+  },
+  "cases": [
+    { "name": "однушка с первого этажа на первый", "move": { "kind": "flat", "rooms": 1, "fromFloor": 1, "fromLift": "none", "toFloor": 1, "toLift": "none", "km": 10, "packing": "none" }, "lines": [3700, 0, 0, 0, 0], "total": 3700 },
+    { "name": "трёшка с пятого без лифта, упаковываем мы", "move": { "kind": "flat", "rooms": 3, "fromFloor": 5, "fromLift": "none", "toFloor": 2, "toLift": "passenger", "km": 40, "packing": "full" }, "lines": [6300, 1440, 750, 800, 3300], "total": 12590 },
+    { "name": "грузовой лифт бесплатный, километры ровно в пределах", "move": { "kind": "flat", "rooms": 2, "fromFloor": 9, "fromLift": "cargo", "toFloor": 12, "toLift": "passenger", "km": 15, "packing": "materials" }, "lines": [5000, 0, 500, 0, 700], "total": 6200 },
+    { "name": "офис за город", "move": { "kind": "office", "rooms": 4, "fromFloor": 3, "fromLift": "none", "toFloor": 7, "toLift": "cargo", "km": 120, "packing": "materials" }, "lines": [10000, 960, 0, 3360, 1400], "total": 15720 },
+    { "name": "первый этаж бесплатный, даже если есть лифт", "move": { "kind": "flat", "rooms": 5, "fromFloor": 1, "fromLift": "passenger", "toFloor": 16, "toLift": "none", "km": 1, "packing": "none" }, "lines": [8900, 0, 9000, 0, 0], "total": 17900 },
+    { "name": "один километр сверх", "move": { "kind": "office", "rooms": 1, "fromFloor": 2, "fromLift": "none", "toFloor": 1, "toLift": "cargo", "km": 16, "packing": "full" }, "lines": [4900, 120, 0, 32, 1100], "total": 6152 }
+  ]
+}
