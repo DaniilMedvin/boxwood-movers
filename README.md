@@ -26,6 +26,6 @@ The full version is an ASP.NET Core API with PostgreSQL and a React site. It sta
 docker compose up --build
 ```
 
-The site on GitHub Pages is the same frontend without a server: `web/src/api/demo.ts` replaces the API and keeps the data in your browser, and the admin area opens with one button. The price formula exists in both C# and TypeScript, and both are checked against the same examples in `seed/price-cases.json`. The characters and scenes are built in Blender by the scripts in `tools`.
+The site on GitHub Pages is the same frontend without a server: `web/src/api/demo.ts` replaces the API and keeps the data in your browser, and the admin area opens with one button. The price formula exists in both C# and TypeScript, and both are checked against the same examples in `seed/price-cases.json`.
 
-This is a demo: the company, address and phone numbers are made up, and nobody receives the requests.
+Study project: the company, prices and requests are made up. For the images and the font, see [CREDITS.md](CREDITS.md).
