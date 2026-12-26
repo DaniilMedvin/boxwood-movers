@@ -11,9 +11,11 @@ public class Seeder(AppDbContext db, IConfiguration config, IPasswordHasher<Staf
 {
     private record SeedTariff(int DaysAgo, Rates Rates);
 
+    private record SeedStep(RequestStatus Status, int HoursAgo);
+
     private record SeedRequest(
-        string Code, string Name, string Phone, string Comment, int InDays, int HoursAgo, int Tariff, Move Move,
-        RequestStatus[] Path, string Note);
+        string Code, string Name, string Phone, string Comment, int InDays, int Tariff, Move Move,
+        SeedStep[] History, string Note);
 
     public async Task RunAsync(CancellationToken ct)
     {
@@ -71,7 +73,7 @@ public class Seeder(AppDbContext db, IConfiguration config, IPasswordHasher<Staf
         }
         foreach (SeedRequest seed in await ReadAsync<SeedRequest>(Path.Combine(path, "requests.json"), ct))
         {
-            DateTimeOffset created = now.AddHours(-seed.HoursAgo);
+            List<StatusChange> history = [.. seed.History.Select(h => new StatusChange(h.Status, now.AddHours(-h.HoursAgo)))];
             Tariff tariff = tariffs[seed.Tariff];
             db.Requests.Add(new MoveRequest
             {
@@ -83,10 +85,10 @@ public class Seeder(AppDbContext db, IConfiguration config, IPasswordHasher<Staf
                 Move = seed.Move,
                 Price = PriceCalculator.Calculate(seed.Move, tariff.Rates),
                 TariffId = tariff.Id,
-                Status = seed.Path[^1],
-                History = seed.Path.Select((status, i) => new StatusChange(status, created.AddHours(i * 3))).ToList(),
+                Status = history[^1].Status,
+                History = history,
                 Note = seed.Note,
-                CreatedAt = created
+                CreatedAt = history[0].At
             });
             await db.SaveChangesAsync(ct);
         }
