@@ -70,7 +70,7 @@ export function HomePage() {
         {t.services.items.map((s) => (
           <A key={s.image} to="/services" data-tone={s.tone}>
             <h2>{s.title}</h2>
-            <img src={asset(`img/${s.image}.webp`)} alt="" width={800} height={1120} loading="lazy" />
+            <img src={asset(`img/${s.image}.webp`)} alt="" width={1200} height={1000} loading="lazy" />
           </A>
         ))}
       </section>

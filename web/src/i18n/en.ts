@@ -92,16 +92,16 @@ export const en: Dict = {
 
   describe: (m: Move) => {
     const packing = { none: 'you pack', materials: 'packing materials included', full: 'packing included' }[m.packing]
-    return `${rooms(m.kind, m.rooms)}, ${floor(m.fromFloor, m.fromLift)} → ${floor(m.toFloor, m.toLift)}, ${m.km} km, ${packing}`
+    return `${rooms(m.kind, m.rooms)}, ${floor(m.fromFloor, m.fromLift)} → ${floor(m.toFloor, m.toLift)}, ${m.km}\u00a0km, ${packing}`
   },
 
   services: {
     title: 'What we move',
     intro: 'Flats of up to five rooms and offices of up to thirty desks. A crew has two to five people, and the van matches the volume.',
     items: [
-      { image: 'flat-4', tone: 'green', title: 'Flats', text: 'We take furniture apart and put it back together, remove lamps and curtain rails, and cover the floors in the stairwell. Old furniture can go to the dump on the way.', list: ['Furniture taken apart and assembled', 'Covers for mattresses and sofas', 'Any floor, with or without a lift'], link: 'Price a flat', to: '/calculator?kind=flat' },
-      { image: 'office-4', tone: 'blue', title: 'Small offices', text: 'We move in the evening or over a weekend, so nobody loses a working day. Every desk is labelled and set up in the same order.', list: ['A seating plan for the new place', 'Boxes numbered by desk', 'Separate packing for monitors'], link: 'Price an office', to: '/calculator?kind=office&rooms=3' },
-      { image: 'flat-1', tone: 'yellow', title: 'Packing', text: 'Pack yourself, take our materials or leave it all to us. Then dishes, books and clothes travel in labelled boxes.', list: ['Boxes, wrap and tape', 'Wardrobe boxes for clothes on hangers', 'Unpacking and cardboard removal'], link: 'Price with packing', to: '/calculator?packing=full' },
+      { image: 'pallet-flat', tone: 'green', title: 'Flats', text: 'We take furniture apart and put it back together, remove lamps and curtain rails, and cover the floors in the stairwell. Old furniture can go to the dump on the way.', list: ['Furniture taken apart and assembled', 'Covers for mattresses and sofas', 'Any floor, with or without a lift'], link: 'Price a flat', to: '/calculator?kind=flat' },
+      { image: 'pallet-office', tone: 'blue', title: 'Small offices', text: 'We move in the evening or over a weekend, so nobody loses a working day. Every desk is labelled and set up in the same order.', list: ['A seating plan for the new place', 'Boxes numbered by desk', 'Separate packing for monitors'], link: 'Price an office', to: '/calculator?kind=office&rooms=3' },
+      { image: 'pallet-packing', tone: 'yellow', title: 'Packing', text: 'Pack yourself, take our materials or leave it all to us. Then dishes, books and clothes travel in labelled boxes.', list: ['Boxes, wrap and tape', 'Wardrobe boxes for clothes on hangers', 'Unpacking and cardboard removal'], link: 'Price with packing', to: '/calculator?packing=full' },
     ],
     notTitle: 'What we don’t move',
     not: ['Animals, and plants taller than two metres', 'Gas cylinders, paint and solvents', 'Money, jewellery and documents: keep them with you', 'Safes and machines heavier than 300 kg'],

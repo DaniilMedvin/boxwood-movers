@@ -67,7 +67,7 @@
 .service { display: grid; grid-template-columns: 1fr 1fr; }
 .service:nth-of-type(even) .service-picture { order: 2; }
 .service-picture { display: grid; place-items: end center; }
-.service-picture img { width: min(25rem, 78%); height: auto; }
+.service-picture img { width: min(40rem, 92%); height: auto; }
 .service-text { padding: clamp(1.75rem, 5vw, 4rem) var(--pad); align-self: center; }
 .service-text h2 { font-size: clamp(1.75rem, 3.2vw, 2.375rem); }
 .service-text p { margin-block: 0.875rem 1.25rem; font-size: 1.0625rem; }
@@ -166,7 +166,7 @@
   .tiles { grid-template-columns: 1fr; }
   .tiles a { flex-direction: row; align-items: center; }
   .tiles h2 { padding: 0 1.25rem; font-size: 1.4375rem; }
-  .tiles img { width: 42%; }
+  .tiles img { width: 52%; }
   .ticket dd { font-size: 1.4375rem; }
   .calc-buttons { flex-wrap: wrap; }
   dl.dotted > div, .contacts dl.dotted > div { grid-template-columns: 1fr; }
