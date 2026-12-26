@@ -1,0 +1,66 @@
+.admin-demo { background: var(--blue); padding: 10px var(--pad); font-size: 15px; }
+.admin main { padding: 32px var(--pad) 60px; }
+.admin main > .notice { margin: 0; }
+.admin h1 { font-size: 36px; }
+.admin-intro { max-width: 62ch; margin-top: 10px; }
+.admin-message { min-height: 48px; padding-block: 12px; font-weight: 600; color: var(--green); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
+.tabs label { position: relative; }
+.tabs span { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 8px 14px; font-weight: 600; box-shadow: inset 0 0 0 1.5px #7f8883; }
+.tabs b { font-weight: 400; }
+.tabs label:hover span { background: var(--pale); }
+.tabs input:checked + span { background: var(--green); color: #fff; box-shadow: none; }
+
+.requests { display: grid; grid-template-columns: minmax(280px, 360px) 1fr; gap: 32px; align-items: start; }
+.requests li { border-top: 1px dotted #8b948f; }
+.requests li:last-child { border-bottom: 1px dotted #8b948f; }
+.requests li button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 12px 14px; text-align: left; }
+.requests li button:hover { background: #f2f5f3; }
+.requests li button[aria-pressed='true'] { background: var(--pale); }
+.requests li button > :nth-child(even) { text-align: right; }
+.requests li span { font-size: 15px; color: var(--muted); }
+.requests li [data-status='new'] { color: var(--danger); font-weight: 600; }
+.request-card { display: grid; gap: 24px; }
+.request-card header p { margin-top: 4px; color: var(--muted); }
+.request-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.request-card dl.dotted > div { grid-template-columns: 150px 1fr; }
+.request-card dl a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -10px; }
+.request-price { background: #f2f5f3; padding: 20px 24px; }
+.request-price h3 { margin-bottom: 12px; font-size: 20px; }
+.request-price > p { margin-top: 12px; font-weight: 500; }
+.request-card .field .button { margin-top: 10px; }
+
+.tariff-editor { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; margin-top: 28px; }
+.tariff-editor form { display: grid; gap: 28px; }
+.tariff-editor form > .button { justify-self: start; }
+.tariff-editor form > .admin-message { margin-top: -24px; }
+.tariff-editor fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; align-items: end; }
+.tariff-editor legend { font-size: 22px; font-weight: 700; margin-bottom: 14px; }
+.tariff-editor .field > label { font-weight: 500; font-size: 15px; }
+.tariff-editor .block { padding: 24px; }
+.tariff-editor aside h2 { font-size: 20px; margin-bottom: 12px; }
+.tariff-editor table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.tariff-editor th { font-weight: 500; text-align: left; }
+.tariff-editor thead th, .tariff-editor tbody td { text-align: right; white-space: nowrap; }
+.tariff-editor tbody tr > * { border-top: 1px dotted #6d7771; padding-block: 9px; }
+.tariff-editor tbody td { padding-left: 12px; }
+.tariff-editor [data-changed] { font-weight: 700; color: var(--green); }
+.history { margin-top: 28px; }
+
+.login { min-height: 100svh; display: grid; place-items: center; padding: 20px; }
+.login form { width: min(440px, 100%); display: grid; gap: 20px; background: #fff; padding: 28px 32px 36px; }
+.login-head { display: flex; justify-content: space-between; align-items: center; }
+.login-head > a { color: var(--ink); }
+.login-head .logo { width: 176px; }
+.login-head .langs a { display: flex; align-items: center; min-height: 44px; padding-inline: 12px; position: relative; color: var(--muted); font-size: 14px; font-weight: 400; }
+.login-head .langs a[aria-current] { color: var(--ink); font-weight: 700; }
+.login h1 { font-size: 30px; }
+
+@media (max-width: 860px) {
+  .requests, .tariff-editor { grid-template-columns: 1fr; }
+  .admin .nav { flex-direction: row; gap: 24px; }
+}
+@media (max-width: 560px) {
+  .tariff-editor fieldset, .request-card dl.dotted > div { grid-template-columns: 1fr; }
+}
